@@ -2,7 +2,7 @@
 
 **`Estudante de Ciência da Computação`**
 
-Me chamo Kilvy Emanuel, tenho 18 anos e sou natural de Sergipe. Atualmente, estou cursando Ciência da Computação na UFS. Desde cedo, sou apaixonado por jogos e tecnologia, sempre tive o sonho em ser um profissional da area da computação e acredito no poder da tecnologia de transformar ideias complexas em soluções digitais eficientes e seguras. Ao ingressar no curso de Ciência da Computação, confirmei que encontrei o caminho certo para canalizar essa energia em aprendizado e inovação.
+Me chamo Kilvy Emanuel, tenho 19 anos e sou natural de Sergipe. Atualmente, estou cursando Ciência da Computação na UFS. Desde cedo, sou apaixonado por jogos e tecnologia, sempre tive o sonho em ser um profissional da area da computação e acredito no poder da tecnologia de transformar ideias complexas em soluções digitais eficientes e seguras. Ao ingressar no curso de Ciência da Computação, confirmei que encontrei o caminho certo para canalizar essa energia em aprendizado e inovação.
 
 <p align="left">
     <a href="https://www.instagram.com/kilvy_emanuel/" target="_blank">
@@ -90,23 +90,3 @@ Me chamo Kilvy Emanuel, tenho 18 anos e sou natural de Sergipe. Atualmente, esto
 
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=kilvyemanuel&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kilvyemanuel&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
